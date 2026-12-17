@@ -2,7 +2,7 @@ name: Claude Code Warmup
 
 on:
   schedule:
-    - cron: '0 22 * * 0-4'
+    - cron: '47 21 * * 0-4'
     - cron: '0 3 * * 1-5'
   workflow_dispatch: {}
 
